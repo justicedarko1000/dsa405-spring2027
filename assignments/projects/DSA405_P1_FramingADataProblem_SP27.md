@@ -26,6 +26,19 @@ scrape or API. To scrape is to collect data from web pages using a program you w
 an API is a service a site provides so that programs can request its data directly.
 A pre-packaged Kaggle download does not satisfy the web-source requirement.
 
+### Industry starting points (optional)
+
+If you want a project close to supply chain and manufacturing work, these public sources are good places to start. Each one is only one source: P1 still needs a second source you combine with it, and at least one source collected from the web by scraping or an API.
+
+| Source | What it holds | A question it could start |
+|---|---|---|
+| U.S. Census Bureau, *Total Business: Inventories to Sales Ratio*, on FRED (<https://fred.stlouisfed.org/data/ISRATIO>) | A monthly, seasonally adjusted ratio of business inventories to sales | Do inventories pile up relative to sales before or after shipping costs rise? |
+| U.S. Census Bureau, Manufacturers' Shipments, Inventories and Orders survey (M3) (<https://www.census.gov/manufacturing/m3/about_the_surveys/index.html>) | Monthly shipments, new orders, unfilled orders and inventories by manufacturing industry | Which industries' backlogs of unfilled orders recovered fastest after 2021? |
+| Federal Reserve Bank of New York, Global Supply Chain Pressure Index (<https://www.newyorkfed.org/research/policy/gscpi>) | A monthly index built from supply chain survey measures and global transport costs; zero is its average | Does the index move ahead of changes in U.S. manufacturing orders? |
+| Bureau of Transportation Statistics, Airline On-Time Performance (<https://www.transtats.bts.gov/DatabaseInfo.asp?QO_VQ=EFD>) | Scheduled and actual departure and arrival times reported by U.S. air carriers, monthly | How do delays at a hub airport spread to the rest of a carrier's network? |
+
+Be careful with the questions in the last column. Two series moving together does not show that one causes the other. P1 asks for a question you can answer; "Does A move ahead of B?" is answerable, "Does A cause B?" usually is not with this data alone.
+
 ---
 
 ## Deliverables
