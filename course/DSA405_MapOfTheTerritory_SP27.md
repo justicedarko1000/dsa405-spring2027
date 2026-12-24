@@ -15,6 +15,14 @@ This course used one toolkit on purpose: `pandas`, `requests`, BeautifulSoup, re
 | **Playwright** | A Python library to automate Chromium, Firefox, and WebKit browsers with a single API. It loads a page the way a browser does, including content built by JavaScript after the page arrives. | Weeks 9 and 10. You still find elements with CSS selectors, still check the count, still wait between requests, and still read `robots.txt` and the terms first. A real browser is slower and heavier than `requests`, so use it only when `requests` gets an empty page. |
 | **uv** | "An extremely fast Python package and project manager, written in Rust," meant to replace `pip`, `virtualenv`, and several other tools with one. | P4's stranger test. A project file that pins every package version is what lets a stranger reproduce your notebook. uv makes that file for you. |
 
+## Where your data lands at work
+
+Most companies now keep their data on a cloud platform, such as Azure, Databricks, Google Cloud or Snowflake, rather than in files on one computer. A common way to organize it there is the **medallion architecture**. In Databricks' documentation, "the bronze layer contains raw, unvalidated data," "the silver layer represents validated, cleaned, and enriched versions of the data," and gold data "is often highly aggregated" for reports and dashboards.
+
+You have already built every layer. Saving the raw API response in Week 11 is bronze. Your cleaning log from Weeks 3 and 4, and your verification suite from Week 7, are what move data from bronze to silver. Your P4 summary tables are gold. On a platform the same steps run on a schedule, and a failed check stops the data from moving up a layer, which is the cloud version of failing loudly.
+
+If you want to try it, Databricks Free Edition is "a no-cost version of Databricks designed for students, educators, hobbyists" (docs.databricks.com/aws/en/getting-started/free-edition), and DuckDB on your laptop is enough to practice the three layers as three Parquet files.
+
 ## Where to start
 
 - If your next project has more data than Colab's memory: try **Polars** or **DuckDB** on the same question you answered in your project, and check that you get the same numbers.
@@ -28,4 +36,4 @@ Tools change every year. The questions in this course do not: What does one row 
 
 ---
 
-*Sources, checked Dec 23, 2026: Polars README (docs.rs/crate/polars); DuckDB guides, "Querying Parquet Files" and "SQL on Pandas" (duckdb.org/docs/2.0/guides); Apache Parquet overview (parquet.apache.org/docs/overview); Playwright for Python README (github.com/microsoft/playwright-python); uv documentation (docs.astral.sh/uv).*
+*Sources, checked Dec 23 and 24, 2026: Databricks documentation, "What is the medallion lakehouse architecture?" (docs.databricks.com/aws/en/lakehouse/medallion); Polars README (docs.rs/crate/polars); DuckDB guides, "Querying Parquet Files" and "SQL on Pandas" (duckdb.org/docs/2.0/guides); Apache Parquet overview (parquet.apache.org/docs/overview); Playwright for Python README (github.com/microsoft/playwright-python); uv documentation (docs.astral.sh/uv).*
