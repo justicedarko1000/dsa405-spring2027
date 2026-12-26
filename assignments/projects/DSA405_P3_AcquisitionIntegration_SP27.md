@@ -6,7 +6,7 @@
 |---|---|
 | **Introduced** | Week 8 (Mar 5), as A8. Built across Weeks 9–11. |
 | **Due** | **Thursday, Apr 8, 11:59 PM** |
-| **Weight** | 12% of course grade |
+| **Weight** | 12% of course grade · scored on the P3 rubric, 5 criteria |
 | **Submit** | Notebook + repo link. `DSA405_601_SP27_P3_[yourUnityID].ipynb` |
 | **Time** | 6–8 hours across four weeks. |
 
@@ -119,7 +119,7 @@ def verify(df, n_expected):
 
 Over the course of this exercise, did you learn something new about your data? Was there a row count, a match rate, a duplicate you did not know about? A date range that cannot be right?
 
-Write down one thing you learned or one thing that surprised you. If nothing surprised you, described what you checked. 
+Write down one thing you learned or one thing that surprised you. If nothing surprised you, describe what you checked.
 
 ---
 
