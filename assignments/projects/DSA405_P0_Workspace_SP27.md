@@ -14,7 +14,9 @@
 
 ## Purpose
 
-P0 confirms that the required tools work before any coursework depends on them.
+P0 confirms that the required tools work before any coursework depends on them. The
+empty repository you create today is also the start of your project repo: by Week 14 it
+holds the public, job-facing portfolio piece an employer can actually open and read.
 
 ---
 
