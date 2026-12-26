@@ -41,7 +41,7 @@ Proficient on every criterion converts to an 88, a B+. Correct and complete work
 | Recorded final presentation & peer feedback | 6 | 10% |
 | **Project total** | | **55%** |
 
-Remaining 45%: participation 15% (weekly Wreck posts and Lab Part 1), Labs take-home half A1–A11 30%.
+Remaining 45%: participation 15% (weekly Incident Review posts and Lab Part 1), Labs take-home half A1–A11 30%.
 
 ### P4 Scope
 

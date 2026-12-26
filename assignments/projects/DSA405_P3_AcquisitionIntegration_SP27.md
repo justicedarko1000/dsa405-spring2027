@@ -82,8 +82,8 @@ here means your stated understanding of the data was wrong, which is exactly the
 the `validate` option is designed to catch.
 
 There are two common failures, both from the Week 6 and Week 7 videos: a join can **add** rows that should not exist
-(Week 6's fan-out) and it can **remove** rows that should remain (Week 6's wreck, the
-inner join). Which of these two failures does your code guard against?
+(Week 6's fan-out) and it can **remove** rows that should remain (Week 6's incident
+review, the inner join). Which of these two failures does your code guard against?
 
 ### 4. The verification suite
 
