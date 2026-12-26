@@ -4,10 +4,10 @@
 
 A translation sheet for readers already fluent in R, SQL, or spreadsheet formulas: it
 maps each common operation in those languages onto the Python/`pandas` code you will
-read all semester. Skim it during Week 0; keep it open during Weeks 2–5.
+read all semester. Skim it during Week 0; keep it open during Weeks 2–6.
 
-*(This is deliberately the only student document in the course that names other languages.
-All submissions are Python.)*
+*(This is deliberately the only document in the course built around translating between
+languages. All submissions are Python.)*
 
 ## The translation table
 
