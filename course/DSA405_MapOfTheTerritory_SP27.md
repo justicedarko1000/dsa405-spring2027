@@ -27,7 +27,7 @@ If you want to try it, Databricks Free Edition is "a no-cost version of Databric
 
 - If your next project has more data than Colab's memory: try **Polars** or **DuckDB** on the same question you answered in your project, and check that you get the same numbers.
 - If you will share data with other people: save your cleaned table as **Parquet** next to the CSV, and read it back to confirm the types.
-- If a site you need builds its content with JavaScript: read Week 8 again, then try **Playwright** on one page before you write a loop.
+- If a site you need builds its content with JavaScript: read Week 8 again, try Lab 10's optional task on spotting one, then try **Playwright** on one page before you write a loop.
 - If you will keep your project repository alive: set it up with **uv** and run the stranger test again.
 
 ## The part that does not change
