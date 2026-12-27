@@ -38,10 +38,10 @@ Proficient on every criterion converts to an 88, a B+. Correct and complete work
 | P2 — Audit, cleaning log, Provenance Brief | 5 | 10% |
 | P3 — Acquisition & integration | 5 | 12% |
 | P4 — Synthesis | 7 | 18% |
-| Recorded final presentation & peer feedback | 6 | 10% |
-| **Project total** | | **55%** |
+| **Project (Steps & Final Report) total** | | **45%** |
+| Final Presentation: recorded talk & peer feedback | 6 | 15% |
 
-Remaining 45%: participation 15% (weekly Incident Review posts and Lab Part 1), Labs take-home half A1–A11 30%.
+The rest of the course grade: Attendance & Participation 10% (weekly Incident Review posts and Lab Part 1), Assignments 30% (labs, take-home half A1–A11).
 
 ### P4 Scope
 
@@ -208,7 +208,7 @@ Bench Checks are the enforcement mechanism for the course AI policy. They are al
 ---
 
 ## Recorded Final Presentation & Peer Feedback
-**Weeks 13–14 · 10%**
+**Weeks 13–14 · 15% (Final Presentation)**
 
 Talks are three minutes, recorded and posted in the Showcase forum: Group A by Mon Apr 19,
 Group B by Sat Apr 24. Every student also gives feedback on three talks in the other group
