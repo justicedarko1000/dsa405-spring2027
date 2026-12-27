@@ -7,7 +7,7 @@
 | **Introduced** | Week 12 (Apr 9) |
 | **Due** | **Tuesday, Apr 27, 11:59 PM** |
 | **Weight** | 18% of course grade · scored on the P4 rubric, 7 criteria |
-| **Recorded talk** | Group A by Mon Apr 19 · Group B by Sat Apr 24 · separate 10% · see below |
+| **Recorded talk** | Group A by Mon Apr 19 · Group B by Sat Apr 24 · separate 15% (Final Presentation) · see below |
 | **Submit** | Repo URL + notebook + report to Moodle |
 | **Time** | 8–10 hours. Start Apr 9, not Apr 25. |
 
@@ -149,7 +149,7 @@ rewarded.
 
 ## The recorded final presentation
 
-**Three minutes, recorded and posted in the Showcase forum. Separately worth 10%.**
+**Three minutes, recorded and posted in the Showcase forum. Separately worth 15%: the talk and your peer feedback make up the Final Presentation.**
 Showcase groups are posted in Week 11.
 
 | | Post your talk by | Feedback on three talks in the other group by |

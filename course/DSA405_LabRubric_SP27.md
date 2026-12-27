@@ -6,7 +6,7 @@
 
 Each week has **one Lab**. Part 1, the guided practice and its Checkpoint, counts toward
 participation and is scored on engagement. Part 2 is the take-home, **A1 through A11**; together the
-take-homes are **30% of the course grade**. This rubric scores the take-home half.
+take-homes are the Assignments category, **30% of the course grade**. This rubric scores the take-home half.
 
 Nine take-homes across fourteen weeks: A1 (Wk 1), A2 (Wk 2), A3 (Wk 3), A4 (Wk 4),
 A5 (Wk 5), A6 (Wk 7), A8 (Wk 8), A9 (Wk 9), and A11 (Wk 11). Weeks 6, 10, and 12 have no
