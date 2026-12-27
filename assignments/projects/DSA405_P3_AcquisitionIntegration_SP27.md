@@ -87,8 +87,10 @@ review, the inner join). Which of these two failures does your code guard agains
 
 ### 4. The verification suite
 
-**At least three assertions**, each checking a real assumption about the data, each with
-a comment stating **what it protects against**. 
+**At least five assertions**, each checking a real assumption about the data, each with
+a comment stating **what it protects against**. Then show the suite catching a defect:
+make a deliberately changed copy of your own joined data, run the suite on it, and print
+the failure output.
 
 Here are some common types of assertions
 
@@ -130,7 +132,7 @@ Write down one thing you learned or one thing that surprised you. If nothing sur
 | Acquisition code | ×2 | Retrieves reliably, rate-limited, cached, and fails loudly, with one demonstrated catch |
 | Ethics & legality in practice | ×2 | Matches the A8 plan; drift documented |
 | Join design | ×2 | Keys and cardinality stated **before** the merge; alternatives ruled out |
-| **Verification suite** | **×3** | three or more assertions |
+| **Verification suite** | **×3** | five or more assertions, shown catching a changed copy |
 | Reproducibility & readability | ×1 | Runs without errors, readable by a peer, README updated |
 
 Standing requirements still apply: restarted-kernel run, `README.md`, raw data
