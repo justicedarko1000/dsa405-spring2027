@@ -65,7 +65,7 @@ Every other row on every rubric is tier-blind. Careful Tier 1 work can score 3s 
 
 Websites restructure, APIs are shut down, and terms of use change. If this happens to your project, it will most likely happen in March, while you are building P3.
 
-If a source documented in P1 becomes unavailable through no fault of the student, **notify the instructor within 48 hours** with evidence: the old plan, the new response, and what changed. Documented adaptation is scored as a strength. A pipeline that stopped working weeks earlier and is submitted in November without a note is not.
+If a source documented in P1 becomes unavailable through no fault of the student, **notify the instructor within 48 hours** with evidence: the old plan, the new response, and what changed. Documented adaptation is scored as a strength. A pipeline that stopped working weeks earlier and is submitted in April without a note is not.
 
 ### Self-Assessment
 
