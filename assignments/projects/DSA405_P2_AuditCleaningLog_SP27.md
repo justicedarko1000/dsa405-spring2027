@@ -246,4 +246,4 @@ put the effort into the **provenance** and the **limits** of the data. A well-cu
 dataset was curated by someone, for a purpose, and asking what they left out is a more
 valuable question than fixing typos.
 
-If you are unsure whether this applies, ask me in the Q&A forum or by email.
+If you are unsure whether this applies, ask me in the Student Help Forum or by email.

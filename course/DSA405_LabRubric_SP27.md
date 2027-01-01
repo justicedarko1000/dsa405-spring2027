@@ -19,7 +19,7 @@ and Lab 8. Week 7's take-home kept the name A6, because it was assigned before t
 That is why there is no A7, A10, or A12.
 
 Budget: Part 2 should take **45–60 minutes**, continuing what Part 1 started rather than
-starting over. If it routinely takes longer, tell me in the Q&A forum or by email.
+starting over. If it routinely takes longer, tell me in the Student Help Forum or by email.
 
 Submission naming: `DSA405_601_SP27_A2_[yourUnityID]`, and so on.
 
