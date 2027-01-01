@@ -16,7 +16,7 @@ A new week opens every Friday morning, and its work is due the following
 **Thursday at 11:59 PM**. Each week moves the same way a small piece of work moves on a
 data team:
 
-- **Brief:** three short videos set out the problem and the tools for it.
+- **Brief:** one recorded video, in three short parts, sets out the problem and the tools for it.
 - **Build:** the lab. Part 1 counts toward participation; Part 2 is the graded assignment.
 - **Review:** the weekly **Incident Review** on the Moodle forum, where we take apart a
   pipeline that went wrong and work out how to catch it next time.

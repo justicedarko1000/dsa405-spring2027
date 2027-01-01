@@ -232,6 +232,6 @@ The finished project is a public repository containing a documented, reproducibl
 multi-source data pipeline, with a data dictionary, a cleaning log, a verification
 suite, and an account of what the data cannot support. That is a portfolio piece (a
 finished project you can show an employer as evidence of your skills), and
-the second Week 14 video covers how to present it as one, because "cleaned some data"
+the second part of the Week 14 video covers how to present it as one, because "cleaned some data"
 understates what you did, and "built a validated multi-source pipeline with documented
 provenance" describes it accurately.

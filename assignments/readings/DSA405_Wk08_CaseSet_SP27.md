@@ -5,7 +5,7 @@
 law in this area is not settled and differs by country and state, and a project with real
 legal consequences requires advice from a lawyer.
 
-The Week 8 videos walk through the four buckets and the five cases, so you can watch
+The Week 8 video walks through the four buckets and the five cases, so you can watch
 first and read second. Keep it open while you work Lab 8: the six scenarios are at the
 end. Read it in full before you write A8, because the
 bucket analysis in A8 uses all of it. You do not need to memorize any of it.
