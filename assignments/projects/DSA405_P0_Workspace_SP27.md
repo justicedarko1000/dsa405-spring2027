@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| **Introduced** | Week 1 (Jan 11), Video 3 walks through it |
+| **Introduced** | Week 1 (Jan 11), Part 3 of the Week 1 video walks through it |
 | **Due** | **Thursday, Jan 21, 11:59 PM** |
 | **Weight** | Week 1 participation, completion-graded. No rubric. |
 | **Submit** | Colab share link + repo URL to Moodle. Name the notebook `DSA405_601_SP27_P0_[yourUnityID]` |
